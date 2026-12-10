@@ -7,6 +7,7 @@ Kho lưu trữ source code và báo cáo cho đồ án cuối kỳ môn **Trí t
 ## 1. Giới thiệu bài toán:
 
 Bài toán **Knapsack** là bài toán tối ưu tổ hợp quen thuộc: chọn một tập vật phẩm sao cho tổng trọng lượng không vượt sức chứa và tổng giá trị được chọn là lớn nhất. Mô hình xuất hiện trong lập kế hoạch ngân sách, lựa chọn hàng hóa, phân bổ tài nguyên và nhiều bài toán ra quyết định.
+
 Đồ án xây dựng chương trình giải bài toán **Knapsack** sử dụng hai thuật toán: **Backtracking** và **Ant Colony Optimization (ACO)**. Mục tiêu của chương trình là cài đặt lại các thuật toán, trình bày kết quả qua giao diện form (*Python GUI library: Tkinter*).
 
 ---
