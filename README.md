@@ -14,11 +14,11 @@ Bài toán **Knapsack** là bài toán tối ưu tổ hợp quen thuộc: chọn
 
 ## 2. Phân công nhiệm vụ
 
-| STT | Họ và tên | MSSV | Nhiệm vụ | Mức độ hoàn thành |
+| STT | Họ và tên | MSSV | Nhiệm vụ | Đánh giá |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Trần Quang Huy | 31251026058 |  |  |
-| 2 | Lê Mậu Phục | 31251025351 |  |  |
-| 3 | Nguyễn Phan Tấn Khoa | 31251027185 |  |  |
-| 4 | Nguyễn Hoàng Dự | 31251026684 |  |  |
+| 1 | Trần Quang Huy | 31251026058 |  | 100% |
+| 2 | Lê Mậu Phục | 31251025351 |  | 100% |
+| 3 | Nguyễn Phan Tấn Khoa | 31251027185 |  | 100% |
+| 4 | Nguyễn Hoàng Dự | 31251026684 |  | 100% |
 
 ---
