@@ -16,7 +16,7 @@ Bài toán **Knapsack** là bài toán tối ưu tổ hợp quen thuộc: chọn
 
 | STT | Họ và tên | MSSV | Nhiệm vụ | Đánh giá |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Trần Quang Huy | 31251026058 |  | 100% |
+| 1 | Trần Quang Huy | 31251026058 | Khái niệm và trình bày thuật toán\ Thiết lập thực nghiệm và kết quả nhận được | 100% |
 | 2 | Lê Mậu Phục | 31251025351 |  | 100% |
 | 3 | Nguyễn Phan Tấn Khoa | 31251027185 |  | 100% |
 | 4 | Nguyễn Hoàng Dự | 31251026684 |  | 100% |
