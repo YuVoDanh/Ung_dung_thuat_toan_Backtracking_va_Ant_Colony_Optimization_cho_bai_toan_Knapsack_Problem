@@ -1,0 +1,11 @@
+﻿family,n,trial,source,data_seed,reference_optimum,aco_seed,capacity,timeout_s,bt_value,bt_weight,bt_ms,bt_nodes,bt_status,aco_value,aco_weight,aco_ms,aco_iterations,aco_status,gap_pct
+uncorrelated,30,1,Zenodo:KB002001,,13903,20264226,8362,10.0,13903,8309,0.531,113,optimal,13903,8309,91.166,90,completed,0.0
+uncorrelated,50,1,kplib:R01000/s000,,,20266226,14778,10.0,20995,14721,0.558,182,optimal,20995,14721,132.432,90,completed,0.0
+uncorrelated,100,1,kplib:R01000/s000,,,20271226,22545,10.0,46537,22519,2.534,432,optimal,46537,22519,223.706,90,completed,0.0
+uncorrelated,200,1,kplib:R01000/s000,,,20281226,50310,10.0,84317,50302,2.829,1306,optimal,84311,50300,396.761,90,completed,0.0071
+uncorrelated,500,1,kplib:R01000/s000,,,20311226,118694,10.0,207992,118693,2.126,1,optimal,207897,118687,920.428,90,completed,0.0457
+strongly_correlated,30,1,Zenodo:KB002201,,7847,20364226,5848,10.0,7847,5847,0.754,682,optimal,7847,5847,52.502,90,completed,0.0
+strongly_correlated,50,1,kplib:R01000/s000,,,20366226,14239,10.0,17539,14239,21.582,30786,optimal,17539,14239,81.618,90,completed,0.0
+strongly_correlated,100,1,kplib:R01000/s000,,,20371226,29017,10.0,35617,29017,110.556,154252,optimal,35603,29003,162.11,90,completed,0.0393
+strongly_correlated,200,1,kplib:R01000/s000,,,20381226,51563,10.0,65363,51563,10000.093,13758496,timeout,65162,51562,346.611,90,completed,
+strongly_correlated,500,1,kplib:R01000/s000,,,20411226,127278,10.0,162178,127278,10000.184,12923698,timeout,160642,127242,930.117,90,completed,

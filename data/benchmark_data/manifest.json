@@ -1,0 +1,102 @@
+[
+  {
+    "family": "uncorrelated",
+    "n": 30,
+    "file": "uncorrelated_30.kp",
+    "source": "Zenodo",
+    "instance_id": "KB002001",
+    "reference_optimum": 13903,
+    "url": "https://doi.org/10.5281/zenodo.21976185",
+    "sha256": "e0f1dffb2dfbb90f230d64ad0f94e23c0eae9fe560c7c2315988c25105db1814"
+  },
+  {
+    "family": "strongly_correlated",
+    "n": 30,
+    "file": "strongly_correlated_30.kp",
+    "source": "Zenodo",
+    "instance_id": "KB002201",
+    "reference_optimum": 7847,
+    "url": "https://doi.org/10.5281/zenodo.21976185",
+    "sha256": "762146b6fe2704ccc60d2b6167cbb9dc5a795c35787b47d521c4c9a22a48d84c"
+  },
+  {
+    "family": "uncorrelated",
+    "n": 50,
+    "file": "uncorrelated_50.kp",
+    "source": "kplib",
+    "instance_id": "R01000/s000",
+    "reference_optimum": null,
+    "url": "https://github.com/likr/kplib/blob/c5bea0df8169749caaba5ce7dfcf21437aa1ca5c/00Uncorrelated/n00050/R01000/s000.kp",
+    "sha256": "593a683b2c6b30a0c98d78af2f1ef47d5d57d4995f7279eeba99c5511015c92f"
+  },
+  {
+    "family": "uncorrelated",
+    "n": 100,
+    "file": "uncorrelated_100.kp",
+    "source": "kplib",
+    "instance_id": "R01000/s000",
+    "reference_optimum": null,
+    "url": "https://github.com/likr/kplib/blob/c5bea0df8169749caaba5ce7dfcf21437aa1ca5c/00Uncorrelated/n00100/R01000/s000.kp",
+    "sha256": "e05b24ea5b60e90ad38a2e4b46c87a73f197a5828b06b8bb298c9668ecfafed5"
+  },
+  {
+    "family": "uncorrelated",
+    "n": 200,
+    "file": "uncorrelated_200.kp",
+    "source": "kplib",
+    "instance_id": "R01000/s000",
+    "reference_optimum": null,
+    "url": "https://github.com/likr/kplib/blob/c5bea0df8169749caaba5ce7dfcf21437aa1ca5c/00Uncorrelated/n00200/R01000/s000.kp",
+    "sha256": "16765095a4894c4d4261c9577a37b476ecd9064cc46433c534fb0151eb557aee"
+  },
+  {
+    "family": "uncorrelated",
+    "n": 500,
+    "file": "uncorrelated_500.kp",
+    "source": "kplib",
+    "instance_id": "R01000/s000",
+    "reference_optimum": null,
+    "url": "https://github.com/likr/kplib/blob/c5bea0df8169749caaba5ce7dfcf21437aa1ca5c/00Uncorrelated/n00500/R01000/s000.kp",
+    "sha256": "59f41139d3dad167f1bacfe585d82c720d02ce1a10b0661a1fc6daad8f949eaa"
+  },
+  {
+    "family": "strongly_correlated",
+    "n": 50,
+    "file": "strongly_correlated_50.kp",
+    "source": "kplib",
+    "instance_id": "R01000/s000",
+    "reference_optimum": null,
+    "url": "https://github.com/likr/kplib/blob/c5bea0df8169749caaba5ce7dfcf21437aa1ca5c/02StronglyCorrelated/n00050/R01000/s000.kp",
+    "sha256": "1cb74ace6433522df8e11be3ba3fa62daf0975aec2521c79bb421b9425856f27"
+  },
+  {
+    "family": "strongly_correlated",
+    "n": 100,
+    "file": "strongly_correlated_100.kp",
+    "source": "kplib",
+    "instance_id": "R01000/s000",
+    "reference_optimum": null,
+    "url": "https://github.com/likr/kplib/blob/c5bea0df8169749caaba5ce7dfcf21437aa1ca5c/02StronglyCorrelated/n00100/R01000/s000.kp",
+    "sha256": "a496027b76d6d559f423bb5041fe9b4e6d8aa220e5cee483ee0424b7540a3627"
+  },
+  {
+    "family": "strongly_correlated",
+    "n": 200,
+    "file": "strongly_correlated_200.kp",
+    "source": "kplib",
+    "instance_id": "R01000/s000",
+    "reference_optimum": null,
+    "url": "https://github.com/likr/kplib/blob/c5bea0df8169749caaba5ce7dfcf21437aa1ca5c/02StronglyCorrelated/n00200/R01000/s000.kp",
+    "sha256": "f968720314a5c81badc344dd81099147d26c22d3ae4b44b7c44966a941c5242e"
+  },
+  {
+    "family": "strongly_correlated",
+    "n": 500,
+    "file": "strongly_correlated_500.kp",
+    "source": "kplib",
+    "instance_id": "R01000/s000",
+    "reference_optimum": null,
+    "url": "https://github.com/likr/kplib/blob/c5bea0df8169749caaba5ce7dfcf21437aa1ca5c/02StronglyCorrelated/n00500/R01000/s000.kp",
+    "sha256": "bfd50409cf86b0d41ecdc513de6ae8bc66e74268f3f9ede75c107cd2c932e673"
+  }
+]
